@@ -1,0 +1,7 @@
+{
+  "name": "THK Ai - Pro Image Generator",
+  "description": "A high-performance AI image generation and editing platform powered by Gemini, featuring multi-model support, aspect ratio controls, and advanced image editing capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
